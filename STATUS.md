@@ -7,7 +7,9 @@ status: scaffolded
 
 # STATUS — InventorForge marketing
 
-**Phase:** scaffolded.
+**Phase:** scaffold-with-content (pre-Antigravity content fill, 2026-05-01). `/how` filled with all six step bodies (no examiner-readiness or registry-coverage claims invented). `/pricing` tightened to honest "TBC". Footer carries Canzuk Ltd 17074739.
+
+**Matt-only (untouched by this pass):** `src/pages/index.astro` (six drawing styles section — colour-swap-lesson reference; "real geometry per style" must not soften), `src/pages/about.astro` (founder + advisors confirmed only).
 
 ## Real
 
