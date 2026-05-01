@@ -1,0 +1,97 @@
+/*
+  InventorForge marketing — patent pipeline for solo inventors and small teams.
+  Voice: practical, workshop-floor, slight blueprint nostalgia without the cliché.
+  Palette: paper white, ink black, drafting-blue accent, single rust orange for CTAs.
+*/
+:root {
+  --bg: #fafaf7;            /* paper */
+  --bg-grid: #f3f1ea;
+  --ink: #111315;           /* graphite */
+  --ink-muted: #5a5e66;
+  --blueprint: #1f4a7a;     /* drafting blue */
+  --rust: #b54e1f;          /* tooling rust — single CTA accent */
+  --rule: #d8d3c4;
+
+  --font-display: "Iowan Old Style", Charter, Georgia, serif;
+  --font-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, monospace;
+
+  --measure: 64ch;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 17px; line-height: 1.6; }
+body { margin: 0; min-height: 100vh; }
+
+h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; margin: 0 0 0.5em; letter-spacing: -0.005em; }
+h1 { font-size: clamp(2.4rem, 5vw, 4rem); font-weight: 700; }
+h2 { font-size: clamp(1.4rem, 2.6vw, 2rem); font-weight: 600; margin-top: 2.2em; }
+h3 { font-size: 1.15rem; font-weight: 600; }
+
+p { max-width: var(--measure); margin: 0 0 1em; }
+
+a { color: var(--blueprint); text-underline-offset: 3px; }
+a:hover, a:focus { color: var(--rust); }
+:focus-visible { outline: 2px solid var(--rust); outline-offset: 3px; }
+
+.wrap { width: min(72rem, 100% - 2rem); margin-inline: auto; }
+.section { padding-block: clamp(3rem, 7vw, 6rem); }
+.eyebrow {
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.78rem;
+  color: var(--blueprint);
+  margin-bottom: 0.75rem;
+}
+
+.cta {
+  display: inline-block; padding: 0.85em 1.5em;
+  background: var(--rust); color: var(--bg);
+  border: 1px solid var(--rust);
+  text-decoration: none; font-weight: 600;
+  border-radius: 2px;
+}
+.cta:hover { background: #963f15; color: var(--bg); }
+.cta-ghost {
+  display: inline-block; padding: 0.85em 1.5em;
+  background: transparent; color: var(--blueprint);
+  border: 1px solid var(--blueprint);
+  text-decoration: none; font-weight: 600;
+  border-radius: 2px;
+}
+.cta-ghost:hover { background: var(--blueprint); color: var(--bg); }
+
+.hdr { padding-block: 1.25rem; border-bottom: 1px solid var(--rule); }
+.row { display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
+.brand { font-family: var(--font-display); font-size: 1.3rem; font-weight: 700; color: var(--ink); text-decoration: none; }
+.brand .forge { color: var(--rust); }
+.hdr nav a { color: var(--ink); text-decoration: none; margin-left: 1.5rem; }
+.hdr nav a:hover { color: var(--rust); }
+
+.ftr { margin-top: 5rem; padding-block: 2.5rem; border-top: 1px solid var(--rule); background: var(--bg-grid); color: var(--ink-muted); font-size: 0.92rem; }
+
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--bg); padding: 0.5rem 1rem; }
+
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2.5rem; }
+.card { background: var(--bg); border: 1px solid var(--rule); padding: 1.6rem; border-radius: 2px; }
+
+.pipeline { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 1rem; counter-reset: step; }
+.step { background: var(--bg); border: 1px solid var(--rule); padding: 1.2rem; position: relative; }
+.step::before {
+  counter-increment: step;
+  content: counter(step);
+  font-family: var(--font-mono);
+  color: var(--rust);
+  font-size: 0.78rem;
+  display: block;
+  margin-bottom: 0.4rem;
+}
+.step h3 { font-size: 1rem; margin: 0 0 0.3em; }
+.step p { font-size: 0.92rem; color: var(--ink-muted); margin: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

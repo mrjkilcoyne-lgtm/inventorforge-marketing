@@ -1,0 +1,84 @@
+---
+import Base from '../layouts/Base.astro';
+const appUrl = import.meta.env.PUBLIC_APP_URL || 'https://app.inventorforge.com';
+---
+<Base title="InventorForge — patent pipeline for solo inventors">
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">Patent pipeline · solo and small-team friendly</p>
+      <h1>From shower idea to filing-ready in a weekend.</h1>
+      <p style="font-size:1.2rem;max-width:42ch;">
+        <!-- PLACEHOLDER: Matt's hero pitch. Sketch below shaped to "the patent pipeline" voice. -->
+        InventorForge takes you from a one-line idea to an examiner-ready
+        draft, through six steps you can finish in a weekend &mdash;
+        validation, feasibility, prior art, drafting, schematic, and
+        commercial. Six drawing styles. Real patent search. The bits that
+        used to need a junior associate are now a Friday evening.
+      </p>
+      <p style="margin-top:2rem;">
+        <a class="cta" href={appUrl}>Try the app</a>
+        &nbsp; <a href="/how">See how it works</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--bg-grid);border-block:1px solid var(--rule);">
+    <div class="wrap">
+      <h2>The pipeline.</h2>
+      <p>Six stages. Each one a real artefact you can read, edit, or hand to a lawyer.</p>
+      <div class="pipeline" style="margin-top:1.5rem;">
+        <div class="step"><h3>Idea</h3><p>One-line capture, dated, fingerprinted.</p></div>
+        <div class="step"><h3>Validation</h3><p>Is the problem real? Who else has hit it?</p></div>
+        <div class="step"><h3>Feasibility</h3><p>Can this be built? With what?</p></div>
+        <div class="step"><h3>Prior art</h3><p>Search across patent registries; flag overlap.</p></div>
+        <div class="step"><h3>Drafting</h3><p>Claims, abstract, background, figures.</p></div>
+        <div class="step"><h3>Commercial</h3><p>Licensing, market sizing, filing path.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>Six drawing styles, real geometry per style.</h2>
+      <p>
+        <!-- PLACEHOLDER: list the six styles with short descriptions. Honesty rule from Matt's CLAUDE.md: each style must produce *genuinely different geometry*, not the same drawing in different colours. -->
+      </p>
+      <ul style="max-width:42ch;line-height:1.9;">
+        <li><strong>Patent-office</strong> &mdash; USPTO/EPO conventions, line-weight discipline.</li>
+        <li><strong>Blueprint</strong> &mdash; reversed white-on-blue, drafting style.</li>
+        <li><strong>Vintage-patent</strong> &mdash; 1880s aesthetic with cross-hatching.</li>
+        <li><strong>Technical</strong> &mdash; engineering drawing, dimensioned.</li>
+        <li><strong>Schematic</strong> &mdash; circuit-style abstraction.</li>
+        <li><strong>Cutaway</strong> &mdash; sectional view with internal mechanism.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--bg-grid);border-block:1px solid var(--rule);">
+    <div class="wrap">
+      <h2>Why InventorForge.</h2>
+      <div class="grid-3" style="margin-top:1.5rem;">
+        <article class="card">
+          <h3>Solo-inventor friendly.</h3>
+          <p>The tool meets you where you are: an idea, a notebook, a weekend.</p>
+        </article>
+        <article class="card">
+          <h3>Examiner-aware.</h3>
+          <p>Output is shaped for the conventions a real examiner expects to see.</p>
+        </article>
+        <article class="card">
+          <h3>You own the artefact.</h3>
+          <p>Export the draft as PDF and DOCX. Bring your own filing path.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap" style="text-align:center;">
+      <h2>Stop sitting on the idea.</h2>
+      <p style="margin-inline:auto;">A draft you can hand to a lawyer is worth more than a perfect idea you never wrote down.</p>
+      <p><a class="cta" href={appUrl}>Open the app</a></p>
+    </div>
+  </section>
+</Base>

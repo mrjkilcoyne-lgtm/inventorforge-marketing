@@ -1,0 +1,41 @@
+---
+import '../styles/global.css';
+interface Props { title: string; description?: string; }
+const { title, description = 'InventorForge — patent pipeline for solo inventors and small teams.' } = Astro.props;
+const appUrl = import.meta.env.PUBLIC_APP_URL || 'https://app.inventorforge.com';
+---
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta name="theme-color" content="#1f4a7a" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="hdr">
+    <div class="wrap row">
+      <a class="brand" href="/">Inventor<span class="forge">Forge</span></a>
+      <nav aria-label="Primary">
+        <a href="/how">How it works</a>
+        <a href="/pricing">Pricing</a>
+        <a href="/about">About</a>
+        <a href={appUrl} class="cta-ghost" style="padding:0.4em 1em;">Open the app</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main"><slot /></main>
+  <footer class="ftr">
+    <div class="wrap">
+      <p>&copy; {new Date().getUTCFullYear()} InventorForge. <!-- PLACEHOLDER: legal entity name. --></p>
+      <p><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/contact">Contact</a></p>
+      <p style="font-size:0.82rem;margin-top:0.5rem;">App: <a href={appUrl}>{appUrl}</a> · Sovereign-hosted on Civo K3s.</p>
+    </div>
+  </footer>
+</body>
+</html>
